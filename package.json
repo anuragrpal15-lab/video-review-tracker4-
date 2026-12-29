@@ -1,0 +1,12 @@
+{
+  "name": "video-review-tracker",
+  "version": "1.0.0",
+  "description": "Personal video review and editor payment tracker",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
